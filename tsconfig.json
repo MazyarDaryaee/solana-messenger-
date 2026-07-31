@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "types": ["node", "mocha", "chai", "vitest/globals"],
+    "typeRoots": ["./node_modules/@types"],
+    "lib": ["ES2021", "DOM", "DOM.Iterable"],
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "target": "ES2021",
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  }
+}

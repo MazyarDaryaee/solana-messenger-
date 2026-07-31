@@ -1,0 +1,31 @@
+# macOS and editor state
+.DS_Store
+.idea/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*keypair*.json
+
+# Anchor, Solana, Rust, and test artifacts
+.anchor/
+target/
+test-ledger/
+*.log
+**/*.rs.bk
+
+# JavaScript dependencies and generated frontend output
+node_modules/
+.yarn/
+app/dist/
+coverage/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/

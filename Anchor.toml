@@ -1,0 +1,21 @@
+[toolchain]
+
+[features]
+seeds = false
+skip-lint = false
+
+[programs.localnet]
+solana_messenger = "7jpY4UG1ELSFdGW5pvpzTo1mkxT4WAPkYaD9PT35uSzA"
+
+[programs.devnet]
+solana_messenger = "7jpY4UG1ELSFdGW5pvpzTo1mkxT4WAPkYaD9PT35uSzA"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "Devnet"
+wallet = "~/.config/solana/devnet.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
